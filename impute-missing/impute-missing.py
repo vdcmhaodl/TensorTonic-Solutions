@@ -6,8 +6,7 @@ def impute_missing(X: list, strategy: str = "mean") -> np.ndarray:
     """
     # Write code here
     X = np.asarray(X, dtype=float)
-    if X.size == 0:
-        return X
+    
     if strategy == "mean":
         cols_stat = np.nanmean(X, axis=0)
     else:
